@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprobantes de Venta</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #f0f2f5;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 15px;
+            width: 100%;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.2rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+        }
+        
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            max-width: 380px;
+            width: 100%;
+        }
+        
+        .phone-frame {
+            background: white;
+            border-radius: 20px;
+            padding: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border: 2px solid #ddd;
+        }
+        
+        .photo-container {
+            height: 600px;
+            overflow: hidden;
+            border-radius: 12px;
+            position: relative;
+        }
+        
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+            background: #f8f9fa;
+        }
+        
+        .photo-label {
+            text-align: center;
+            padding: 10px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 480px) {
+            .gallery {
+                max-width: 100%;
+            }
+            
+            .photo-container {
+                height: 500px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Comprobantes de Ventas</h1>
+    </div>
+    
+    <div class="gallery">
+        <!-- Comprobante 1 -->
+        <div class="phone-frame">
+            <div class="photo-container">
+                <img src="comprobante1.jpeg" alt="Comprobante de venta 1">
+            </div>
+            <div class="photo-label">Comprobante frontal</div>
+        </div>
+        
+        <!-- Comprobante 2 -->
+        <div class="phone-frame">
+            <div class="photo-container">
+                <img src="comprobante2.jpeg" alt="Comprobante de venta 2">
+            </div>
+            <div class="photo-label">Comprobante reverso</div>
+        </div>
+        
+        <!-- Comprobante 3 -->
+        <div class="phone-frame">
+            <div class="photo-container">
+                <img src="comprobante3.jpeg" alt="Comprobante de venta 3">
+            </div>
+            <div class="photo-label">Código de autorización</div>
+        </div>
+        
+        <!-- Comprobante 4 -->
+        <div class="phone-frame">
+            <div class="photo-container">
+                <img src="comprobante4.jpeg" alt="Comprobante de venta 4">
+            </div>
+            <div class="photo-label">Detalles del pago</div>
+        </div>
+        
+        <!-- Comprobante 5 -->
+        <div class="phone-frame">
+            <div class="photo-container">
+                <img src="comprobante5.jpeg" alt="Comprobante de venta 5">
+            </div>
+            <div class="photo-label">Información adicional</div>
+        </div>
+    </div>
+</body>
+</html>
